@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legae Global Manufacturers - Manufacturing Innovation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, #1a472a 0%, #2d6a4f 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border: 2px solid #40b34b;
+        }
+
+        .logo-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #40b34b;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a472a 0%, #2d6a4f 100%);
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero .slogan {
+            font-size: 1.5rem;
+            color: #40b34b;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #40b34b;
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .cta-button:hover {
+            background: #2d8f39;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            font-size: 2.5rem;
+            color: #1a472a;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        /* About Section */
+        .about {
+            background: #f8f9fa;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            color: #1a472a;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-text ul {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .about-text li {
+            padding: 0.5rem 0;
+            padding-left: 2rem;
+            position: relative;
+        }
+
+        .about-text li:before {
+            content: "🌿";
+            position: absolute;
+            left: 0;
+        }
+
+        /* Services Section */
+        .services {
+            background: white;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+            border-left: 4px solid #40b34b;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card h3 {
+            color: #1a472a;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* Target Market Section */
+        .target-market {
+            background: #f8f9fa;
+        }
+
+        .market-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .market-info h3 {
+            color: #1a472a;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .market-info p {
+            color: #666;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .market-info ul {
+            list-style: none;
+            margin-top: 1rem;
+        }
+
+        .market-info li {
+            padding: 0.7rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: #666;
+        }
+
+        .market-info li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #40b34b;
+            font-weight: bold;
+        }
+
+        /* 3C's Framework Section */
+        .three-cs {
+            background: white;
+        }
+
+        .three-cs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .cs-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 2.5rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .cs-card:hover {
+            background: linear-gradient(135deg, #1a472a 0%, #2d6a4f 100%);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .cs-card h3 {
+            color: #1a472a;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .cs-card:hover h3 {
+            color: white;
+        }
+
+        .cs-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .cs-card:hover p {
+            color: #e9ecef;
+        }
+
+        .cs-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Mission & Vision */
+        .mission-vision {
+            background: linear-gradient(135deg, #1a472a 0%, #2d6a4f 100%);
+            color: white;
+            margin: 3rem auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .mission-vision h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #40b34b;
+        }
+
+        .mission-vision p {
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a472a;
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        .footer-section h4 {
+            color: #40b34b;
+            margin-bottom: 1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #40b34b;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #40b34b;
+            padding-top: 2rem;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero .slogan {
+                font-size: 1.2rem;
+            }
+
+            section h2 {
+                font-size: 2rem;
+            }
+
+            .about-content,
+            .market-content,
+            .mission-vision {
+                grid-template-columns: 1fr;
+            }
+
+            .three-cs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .logo-icon {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .logo {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="legae.jpeg" alt="Legae Global Logo">
+                </div>
+                <span>Legae Global</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#market">Market</a></li>
+                    <li><a href="#values">Values</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Legae Global Manufacturers</h1>
+            <p class="slogan">Where manufacturing meets innovation — locally rooted and globally ready.</p>
+            <p>Transform your manufacturing operations by aligning people, processes, and communication with advanced automation and digital systems.</p>
+            <button class="cta-button">Get Started Today</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p class="section-subtitle">Building bridges between innovation and tradition in manufacturing</p>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Our Approach</h3>
+                <p>Legae Global Manufacturers assists manufacturing organisations to fix the problems that stop them from working together. We analyze what's disrupting collaboration and implement solutions that stick.</p>
+                <p>Our combination of manufacturing expertise and proven communication methods helps factories:</p>
+                <ul>
+                    <li>Achieve faster system rollouts and adoption</li>
+                    <li>Reduce rework and operational inefficiencies</li>
+                    <li>Build stronger collaboration across sites</li>
+                    <li>Keep operational knowledge intact during transitions</li>
+                    <li>Maintain team morale through change</li>
+                </ul>
+            </div>
+            <div class="about-text">
+                <h3>Our Vision</h3>
+                <p><strong>To make cross border industrial integrations fast, inclusive and reliably productive.</strong></p>
+                <p>We understand that technology alone doesn't drive success. People, processes, and communication must align. That's why we focus on the human side of manufacturing transformation.</p>
+                <p>By preserving operational knowledge and building effective communication systems, we ensure that innovative technology integrates smoothly into your existing culture and operations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Cards -->
+    <section class="mission-vision">
+        <div>
+            <h3>Our Mission</h3>
+            <p>To help manufacturing operations use automation and digital systems while preserving the valuable knowledge of local operations people. We ensure people, processes, and communication work together seamlessly to support manufacturing operations in adopting automation and digital systems without losing operational excellence.</p>
+        </div>
+        <div>
+            <h3>Core Services</h3>
+            <ul style="list-style: none; padding-left: 0;">
+                <li>✓ Diagnostic audits</li>
+                <li>✓ Leadership & facilitation coaching</li>
+                <li>✓ Hybrid inclusion toolkits</li>
+                <li>✓ Rapid prototyping support</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2>Services Offered</h2>
+        <p class="section-subtitle">Comprehensive solutions for manufacturing transformation</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>🏭 Manufacturing</h3>
+                <p>Heavy-duty packaging and material-handling equipment, customized and ready for automation using systems, machines and cutting-edge technology.</p>
+            </div>
+            <div class="service-card">
+                <h3>🤖 Robotics</h3>
+                <p>Engineering and computer science expertise for lean manufacturing and full automation consulting to optimize your operations.</p>
+            </div>
+            <div class="service-card">
+                <h3>💻 Digital Transformation</h3>
+                <p>Predictive analytics, cloud-based training, and production systems designed to make service delivery faster, more efficient and accurate.</p>
+            </div>
+            <div class="service-card">
+                <h3>⚙️ Process Improvement</h3>
+                <p>Industry-specific optimization and redesigned service delivery methods to maximize efficiency and reduce costs.</p>
+            </div>
+            <div class="service-card">
+                <h3>🛡️ Safety & Compliance</h3>
+                <p>Formal and safe engineering services delivered according to all required standards and regulations.</p>
+            </div>
+            <div class="service-card">
+                <h3>👥 Organisational Support</h3>
+                <p>Multi-cultural integration consulting, clear communication strategies, and consistent service delivery across all operations.</p>
+            </div>
+            <div class="service-card">
+                <h3>👨‍💼 Leadership Development</h3>
+                <p>Building emotional intelligence and management capabilities to lead teams effectively through change and transformation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Market Section -->
+    <section class="target-market" id="market">
+        <h2>Who We Serve</h2>
+        <p class="section-subtitle">Tailored solutions for manufacturing leaders</p>
+        <div class="market-content">
+            <div class="market-info">
+                <h3>Target Companies</h3>
+                <p>We primarily work with medium to large manufacturing companies undergoing digital transformation and operational changes.</p>
+                <ul>
+                    <li>100-1,000 employees</li>
+                    <li>Manufacturing and engineering sectors</li>
+                    <li>Companies merging or updating operations</li>
+                    <li>Industries requiring automation integration</li>
+                </ul>
+            </div>
+            <div class="market-info">
+                <h3>Decision Makers We Help</h3>
+                <p>We partner with key stakeholders responsible for successful transformation:</p>
+                <ul>
+                    <li>Operations Directors</li>
+                    <li>Integration Managers</li>
+                    <li>Human Resources Executives</li>
+                    <li>Digital Transformation Leads</li>
+                </ul>
+                <p><strong>Common Challenges We Solve:</strong></p>
+                <ul>
+                    <li>Communication breakdowns during change</li>
+                    <li>Slow system adoption timelines</li>
+                    <li>Project delays and budget overruns</li>
+                    <li>Employee disengagement during transitions</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3C's Framework Section -->
+    <section class="three-cs" id="values">
+        <h2>Our Credibility Framework: The 3 C's</h2>
+        <p class="section-subtitle">Building trust through Competence, Caring, and Character</p>
+        <div class="three-cs-grid">
+            <div class="cs-card">
+                <div class="cs-icon">💡</div>
+                <h3>Competence</h3>
+                <p>We bring deep expertise in manufacturing, engineering, and robotics. Our in-depth knowledge, working experience, and proven results come from direct observation and work in manufacturing environments. We establish competence through transparent communication and demonstrated expertise.</p>
+            </div>
+            <div class="cs-card">
+                <div class="cs-icon">❤️</div>
+                <h3>Caring</h3>
+                <p>We maintain strong long-term relationships and bridge the gap between your company and community. Environmental sustainability is core to our operations. We're committed to quality products and services while preserving resources for future generations.</p>
+            </div>
+            <div class="cs-card">
+                <div class="cs-icon">🤝</div>
+                <h3>Character</h3>
+                <p>Transparency and honesty guide all our interactions. We maintain strict ethical standards and a professional code of conduct. Our commitment to your success is unwavering, ensuring we align with your vision and values at every step.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#market">Target Market</a></li>
+                    <li><a href="#values">Values</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Manufacturing</a></li>
+                    <li><a href="#services">Robotics</a></li>
+                    <li><a href="#services">Digital Transformation</a></li>
+                    <li><a href="#services">Leadership Development</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li>Email: info@legaeglobal.com</li>
+                    <li>Phone: +27 (0) 11 123 4567</li>
+                    <li>Location: South Africa</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Legae Global Manufacturers. All rights reserved.</p>
+            <p>Where manufacturing meets innovation — locally rooted and globally ready.</p>
+        </div>
+    </footer>
+</body>
+</html>
